@@ -33,7 +33,7 @@ function film() {
   const stops = [...document.querySelectorAll('.stops li')];
   const ridge = drawHills(chapters.map((c) => 0.36 + c.effort * 0.05));
   const until = (i) => chapters[i + 1]?.start ?? end;
-  let frame = null, heard = false, played = false, now = -1, time = 0, waiting = 0, loading = false, goal = null, checking = 0;
+  let frame = null, heard = false, played = false, silent = false, now = -1, time = 0, waiting = 0, loading = false, goal = null, checking = 0;
 
   function show(t) {
     time = t;
@@ -57,7 +57,7 @@ function film() {
   const tell = (func, ...args) => send({ event: 'command', func, args });
 
   function load(start) {
-    heard = played = loading = false;
+    heard = played = loading = silent = false;
     goal = null;
     clearInterval(waiting);
     clearTimeout(checking);
@@ -109,9 +109,14 @@ function film() {
     try { message = JSON.parse(e.data); } catch { return; }
     if (!heard) { heard = true; tell('addEventListener', 'onError'); }
     if (message.event === 'onError') return note("This film isn't available here right now.", true);
-    const { currentTime, playerState } = message.info ?? {};
+    const { currentTime, playerState, muted } = message.info ?? {};
     if (playerState != null) loading = playerState === 3;
-    if (playerState === 1 && !played) { played = true; note(''); }
+    const quiet = muted ?? silent;
+    const first = playerState === 1 && !played;
+    if (first) played = true;
+    // Inside the player the browser starts a film without sound until it is tapped.
+    if (first || (played && quiet !== silent)) note(quiet ? 'Sound is off. Tap the speaker in the film.' : '');
+    silent = quiet;
     if (currentTime == null || (!played && !currentTime)) return;
     if (goal !== null && Math.abs(currentTime - goal) > 8) return;
     goal = null;

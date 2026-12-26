@@ -1,0 +1,366 @@
+[
+ {
+  "folder": "02-dawn",
+  "slot": "Dawn",
+  "name": "Begin",
+  "id": "Ytdf3ZQmnzo",
+  "title": "You Can Start Yoga Without Knowing a Single Pose",
+  "minutes": 31,
+  "line": "You don't need to know a single pose.",
+  "colors": {
+   "sky": "#F4C9A8",
+   "land": "#2F4A4A",
+   "sun": "#E8552D",
+   "ink": "#1B1F24"
+  },
+  "minute": {
+   "up": "Breathe in",
+   "down": "Breathe out",
+   "text": "Sit or stand. Breathe in as the sun climbs, out as it sinks. That's it. You just did yoga."
+  },
+  "chapters": [
+   {
+    "start": 156,
+    "label": "Sit",
+    "name": "Sit and breathe",
+    "what": "You sit cross-legged and slow your breathing.",
+    "effort": 1
+   },
+   {
+    "start": 360,
+    "label": "Fold",
+    "name": "Fold forward",
+    "what": "You walk your hands forward and stretch your hips, both ways.",
+    "effort": 2
+   },
+   {
+    "start": 456,
+    "label": "Spine",
+    "name": "Move your spine",
+    "what": "On hands and knees you round your back and rock back.",
+    "effort": 3
+   },
+   {
+    "start": 603,
+    "label": "Lunge",
+    "name": "Stand and lunge",
+    "what": "You stand up, fold, lunge and turn to the side.",
+    "effort": 6
+   },
+   {
+    "start": 794,
+    "label": "Again",
+    "name": "Switch sides",
+    "what": "The same standing sequence on the other side.",
+    "effort": 6
+   },
+   {
+    "start": 984,
+    "label": "Hips",
+    "name": "Lift your hips",
+    "what": "On your back you lift your hips and open them.",
+    "effort": 4
+   },
+   {
+    "start": 1229,
+    "label": "Twist",
+    "name": "Roll and twist",
+    "what": "Your knees rest to one side, then the other.",
+    "effort": 2
+   },
+   {
+    "start": 1401,
+    "label": "Rest",
+    "name": "Lie still",
+    "what": "You lie flat, rest and slowly sit up.",
+    "effort": 0
+   }
+  ]
+ },
+ {
+  "folder": "03-midday",
+  "slot": "Midday",
+  "name": "Unstick",
+  "id": "wCUI1bwlJqA",
+  "title": "Tight Hips Don't Have to Keep You Out of Yoga",
+  "minutes": 33,
+  "line": "For hips that have been sitting.",
+  "colors": {
+   "sky": "#BFDDE6",
+   "land": "#2E5A4E",
+   "sun": "#F2B91D",
+   "ink": "#1B1F24"
+  },
+  "minute": {
+   "up": "Arms up",
+   "down": "Let them sink",
+   "text": "Stand up. Lift both arms as the sun climbs. Let them sink as it goes down."
+  },
+  "chapters": [
+   {
+    "start": 42,
+    "label": "Fold",
+    "name": "Fold while sitting",
+    "what": "You cross your legs and walk your hands forward.",
+    "effort": 2
+   },
+   {
+    "start": 200,
+    "label": "Wrists",
+    "name": "Wake the wrists",
+    "what": "You warm up wrists and feet, then lift your hips.",
+    "effort": 3
+   },
+   {
+    "start": 464,
+    "label": "Lunge",
+    "name": "Lunge and open",
+    "what": "You lunge on one side and stretch hips and thigh.",
+    "effort": 5
+   },
+   {
+    "start": 780,
+    "label": "Plank",
+    "name": "Plank and lift",
+    "what": "A plank, then a few small lifts on your front.",
+    "effort": 6
+   },
+   {
+    "start": 898,
+    "label": "Again",
+    "name": "Switch sides",
+    "what": "The same lunges on the other side.",
+    "effort": 5
+   },
+   {
+    "start": 1400,
+    "label": "Chair",
+    "name": "Sit and reach",
+    "what": "You squat like on a chair, then lift from sitting.",
+    "effort": 6
+   },
+   {
+    "start": 1600,
+    "label": "Hug",
+    "name": "Roll and hug",
+    "what": "On your back you hug your knees and open each hip.",
+    "effort": 2
+   },
+   {
+    "start": 1828,
+    "label": "Rest",
+    "name": "Lie still",
+    "what": "You let your knees fall open and rest.",
+    "effort": 0
+   }
+  ]
+ },
+ {
+  "folder": "04-afternoon",
+  "slot": "Afternoon",
+  "name": "Steady",
+  "id": "Eu79LgIy2PE",
+  "title": "Slow Down and Feel How Hard Balance Can Be",
+  "minutes": 34,
+  "line": "Wobbling is allowed.",
+  "colors": {
+   "sky": "#EAD9A6",
+   "land": "#4A5233",
+   "sun": "#D98A1F",
+   "ink": "#1B1F24"
+  },
+  "minute": {
+   "up": "Lean over",
+   "down": "Come back",
+   "text": "Stand on both feet. Lean onto one foot as the sun climbs, come back as it sinks. Then the other foot. Wobbling counts."
+  },
+  "chapters": [
+   {
+    "start": 88,
+    "label": "Rest",
+    "name": "Rest and breathe",
+    "what": "You rest on your knees with arms stretched forward.",
+    "effort": 1
+   },
+   {
+    "start": 193,
+    "label": "Wrists",
+    "name": "Wake the wrists",
+    "what": "You warm up your wrists on hands and knees.",
+    "effort": 3
+   },
+   {
+    "start": 360,
+    "label": "Wobble",
+    "name": "Start balancing",
+    "what": "From downward dog you balance, fold and lunge.",
+    "effort": 7
+   },
+   {
+    "start": 698,
+    "label": "Planks",
+    "name": "Plank and twist",
+    "what": "Side planks with hip dips, then a seated twist.",
+    "effort": 8
+   },
+   {
+    "start": 893,
+    "label": "Stand",
+    "name": "Stand and flow",
+    "what": "You stand on one leg, then flow through planks.",
+    "effort": 8
+   },
+   {
+    "start": 1086,
+    "label": "Again",
+    "name": "Switch sides",
+    "what": "The balance sequence again, on the other side.",
+    "effort": 7
+   },
+   {
+    "start": 1608,
+    "label": "Hips",
+    "name": "Lift your hips",
+    "what": "You lift your hips from sitting and from lying.",
+    "effort": 6
+   },
+   {
+    "start": 1798,
+    "label": "Sit",
+    "name": "Sit in silence",
+    "what": "You sit still and follow your breath.",
+    "effort": 0
+   }
+  ]
+ },
+ {
+  "folder": "05-evening",
+  "slot": "Evening",
+  "name": "Slow down",
+  "id": "nOf9k9rzrH0",
+  "title": "You Can Slow Down Without Doing Nothing",
+  "minutes": 40,
+  "line": "Slower, not nothing.",
+  "colors": {
+   "sky": "#D9765A",
+   "land": "#2B2F3A",
+   "sun": "#F6E3C5",
+   "ink": "#1B1F24"
+  },
+  "minute": {
+   "up": "Breathe in",
+   "down": "Long way out",
+   "text": "Put everything down. Breathe in as the sun climbs. Breathe out as it sinks, and let the out-breath be the long one."
+  },
+  "sample": true,
+  "chapters": [
+   {
+    "start": 0,
+    "label": "Arrive",
+    "name": "Arrive",
+    "effort": 2,
+    "what": ""
+   },
+   {
+    "start": 300,
+    "label": "Unwind",
+    "name": "Unwind",
+    "effort": 2,
+    "what": ""
+   },
+   {
+    "start": 840,
+    "label": "Move",
+    "name": "Move slowly",
+    "effort": 4,
+    "what": ""
+   },
+   {
+    "start": 1320,
+    "label": "Hold",
+    "name": "Stay a while",
+    "effort": 4,
+    "what": ""
+   },
+   {
+    "start": 1800,
+    "label": "Fold",
+    "name": "Down to the floor",
+    "effort": 2,
+    "what": ""
+   },
+   {
+    "start": 2160,
+    "label": "Rest",
+    "name": "Lie still",
+    "effort": 2,
+    "what": ""
+   }
+  ]
+ },
+ {
+  "folder": "06-night",
+  "slot": "Night",
+  "name": "Let go",
+  "id": "dMqeBR1UuDk",
+  "title": "Stop Trying So Hard to Relax Before Bed",
+  "minutes": 31,
+  "line": "For the end of the day.",
+  "colors": {
+   "sky": "#16233A",
+   "land": "#0C1422",
+   "sun": "#EDE6D6",
+   "ink": "#F6F1E7"
+  },
+  "minute": {
+   "up": "Breathe in",
+   "down": "Let go",
+   "text": "Lie down or lean back. Follow the moon over the hills. When the minute is over, stay a little longer."
+  },
+  "sample": true,
+  "chapters": [
+   {
+    "start": 0,
+    "label": "Arrive",
+    "name": "Arrive",
+    "effort": 2,
+    "what": ""
+   },
+   {
+    "start": 240,
+    "label": "Soften",
+    "name": "Soften",
+    "effort": 2,
+    "what": ""
+   },
+   {
+    "start": 600,
+    "label": "Stretch",
+    "name": "Long stretches",
+    "effort": 4,
+    "what": ""
+   },
+   {
+    "start": 960,
+    "label": "Twist",
+    "name": "Lie and twist",
+    "effort": 2,
+    "what": ""
+   },
+   {
+    "start": 1320,
+    "label": "Legs up",
+    "name": "Legs up",
+    "effort": 2,
+    "what": ""
+   },
+   {
+    "start": 1560,
+    "label": "Rest",
+    "name": "Lie still",
+    "effort": 2,
+    "what": ""
+   }
+  ]
+ }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "Final",
+    "questionText": "You fall out of a balance. What does the teacher say?",
+    "options": [
+      "Start the film again",
+      "Laugh it off",
+      "Hold your breath and freeze"
+    ],
+    "correctIndex": 1,
+    "explanation": "Laugh it off and step back in."
+  },
+  {
+    "kind": "Final",
+    "questionText": "Your wrists want a break. When may you take one?",
+    "options": [
+      "Whenever you need one",
+      "Only after the last plank",
+      "Next Tuesday"
+    ],
+    "correctIndex": 0,
+    "explanation": "The teacher says it early on: take a wrist break whenever you need one."
+  },
+  {
+    "kind": "Final",
+    "questionText": "The class starts in \"child's pose\". What does it look like?",
+    "options": [
+      "Standing on one leg",
+      "Running in circles",
+      "Resting on your knees"
+    ],
+    "correctIndex": 2,
+    "explanation": "You rest on your knees, arms stretched forward. The wobbling comes later."
+  }
+]

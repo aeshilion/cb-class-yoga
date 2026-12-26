@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "Final",
+    "questionText": "You have no yoga block. What does the teacher say works too?",
+    "options": [
+      "A book",
+      "A cushion fight",
+      "A sleeping cat"
+    ],
+    "correctIndex": 0,
+    "explanation": "Blocks or books. Finally a use for the thick ones."
+  },
+  {
+    "kind": "Final",
+    "questionText": "What do you sit on in \"chair pose\"?",
+    "options": [
+      "The edge of the sofa",
+      "A yoga block",
+      "Nothing. You just bend your knees as if you did."
+    ],
+    "correctIndex": 2,
+    "explanation": "The chair is imaginary. Your legs will notice."
+  },
+  {
+    "kind": "Final",
+    "questionText": "What is a \"happy baby\"?",
+    "options": [
+      "Someone who slept through the class",
+      "You, on your back, holding your knees or feet",
+      "The film after this one"
+    ],
+    "correctIndex": 1,
+    "explanation": "You lie on your back and hold your knees or feet. Babies do it all day."
+  }
+]

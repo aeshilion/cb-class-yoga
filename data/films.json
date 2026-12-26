@@ -172,7 +172,7 @@
   "minute": {
    "up": "Lean over",
    "down": "Come back",
-   "text": "Stand on both feet. Lean onto one foot as the sun climbs, come back as it sinks. Then the other foot. Wobbling counts."
+   "text": "Lean onto one foot as the sun climbs, come back as it sinks. Then the other foot."
   },
   "chapters": [
    {
@@ -250,51 +250,64 @@
   "minute": {
    "up": "Breathe in",
    "down": "Long way out",
-   "text": "Put everything down. Breathe in as the sun climbs. Breathe out as it sinks, and let the out-breath be the long one."
+   "text": "Put everything down. Breathe in as the sun climbs, out as it sinks. Take the long way out."
   },
-  "sample": true,
   "chapters": [
    {
-    "start": 0,
+    "start": 57,
     "label": "Arrive",
-    "name": "Arrive",
-    "effort": 2,
-    "what": ""
+    "name": "Arrive on back",
+    "what": "You lie down and slow your breathing.",
+    "effort": 0
    },
    {
-    "start": 300,
-    "label": "Unwind",
-    "name": "Unwind",
-    "effort": 2,
-    "what": ""
+    "start": 197,
+    "label": "Twist",
+    "name": "Lift and twist",
+    "what": "You lift your hips, then roll your knees sideways.",
+    "effort": 2
    },
    {
-    "start": 840,
-    "label": "Move",
-    "name": "Move slowly",
-    "effort": 4,
-    "what": ""
+    "start": 323,
+    "label": "Warm",
+    "name": "Warm the back",
+    "what": "On hands and knees you loosen wrists and back.",
+    "effort": 3
    },
    {
-    "start": 1320,
-    "label": "Hold",
-    "name": "Stay a while",
-    "effort": 4,
-    "what": ""
+    "start": 581,
+    "label": "Lunge",
+    "name": "Lunge and balance",
+    "what": "You lunge, twist, squat sideways and sit low.",
+    "effort": 6
    },
    {
-    "start": 1800,
+    "start": 1004,
+    "label": "Again",
+    "name": "Switch sides",
+    "what": "The standing sequence again, on the other side.",
+    "effort": 6
+   },
+   {
+    "start": 1249,
     "label": "Fold",
-    "name": "Down to the floor",
-    "effort": 2,
-    "what": ""
+    "name": "Sit and fold",
+    "what": "You lift from sitting, then fold over your legs.",
+    "effort": 4
    },
    {
-    "start": 2160,
+    "start": 1513,
     "label": "Rest",
-    "name": "Lie still",
-    "effort": 2,
-    "what": ""
+    "name": "Rest flat",
+    "what": "You hug your knees, then lie still.",
+    "effort": 0
+   },
+   {
+    "start": 1920,
+    "label": "Sit",
+    "name": "Sit in silence",
+    "what": "You sit and notice the air at your nose.",
+    "effort": 0
    }
   ]
  },
@@ -305,7 +318,7 @@
   "id": "dMqeBR1UuDk",
   "title": "Stop Trying So Hard to Relax Before Bed",
   "minutes": 31,
-  "line": "For the end of the day.",
+  "line": "Bring pillows and find a free wall.",
   "colors": {
    "sky": "#16233A",
    "land": "#0C1422",
@@ -317,49 +330,55 @@
    "down": "Let go",
    "text": "Lie down or lean back. Follow the moon over the hills. When the minute is over, stay a little longer."
   },
-  "sample": true,
   "chapters": [
    {
-    "start": 0,
-    "label": "Arrive",
-    "name": "Arrive",
-    "effort": 2,
-    "what": ""
+    "start": 124,
+    "label": "Wall",
+    "name": "Legs up wall",
+    "what": "You rest your legs up the wall and breathe.",
+    "effort": 1
    },
    {
-    "start": 240,
-    "label": "Soften",
-    "name": "Soften",
-    "effort": 2,
-    "what": ""
+    "start": 602,
+    "label": "Open",
+    "name": "Open on pillows",
+    "what": "You lie back on a pillow and let your knees open.",
+    "effort": 0
    },
    {
-    "start": 600,
-    "label": "Stretch",
-    "name": "Long stretches",
-    "effort": 4,
-    "what": ""
+    "start": 916,
+    "label": "Hug",
+    "name": "Hug the pillow",
+    "what": "You lay your chest on pillows in a soft twist.",
+    "effort": 1
    },
    {
-    "start": 960,
-    "label": "Twist",
-    "name": "Lie and twist",
-    "effort": 2,
-    "what": ""
+    "start": 1075,
+    "label": "Again",
+    "name": "Other side",
+    "what": "The same soft twist on the other side.",
+    "effort": 1
    },
    {
-    "start": 1320,
-    "label": "Legs up",
-    "name": "Legs up",
-    "effort": 2,
-    "what": ""
+    "start": 1276,
+    "label": "Circle",
+    "name": "Move gently",
+    "what": "You circle your hips, round your back and fold.",
+    "effort": 2
    },
    {
-    "start": 1560,
+    "start": 1410,
+    "label": "Belly",
+    "name": "Rest on belly",
+    "what": "You lie on your front, forehead on your hands.",
+    "effort": 0
+   },
+   {
+    "start": 1480,
     "label": "Rest",
     "name": "Lie still",
-    "effort": 2,
-    "what": ""
+    "what": "You lie on your back and let everything be heavy.",
+    "effort": 0
    }
   ]
  }

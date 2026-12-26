@@ -39,9 +39,10 @@ button, .go { font: inherit; color: inherit; background: none; border: 0; paddin
 .on .stops button { opacity: .72; }
 .on .stops .now button { opacity: 1; font-weight: 750; }
 .screen { position: absolute; left: 0; top: 0; background: #000; }
+.screen:empty { background: var(--land); }
 .screen iframe { position: absolute; left: 0; top: 0; border: 0; width: calc(100% / var(--k)); height: calc(100% / var(--k)); transform: scale(var(--k)); transform-origin: 0 0; }
 .side { position: absolute; display: flex; flex-direction: column; }
-.side .now-name { font: 700 1.25rem/1.05 ui-serif, "New York", Georgia, serif; }
+.side .now-name { font: 700 1.02rem/1.05 ui-serif, "New York", Georgia, serif; }
 .side .note { font-size: .86rem; line-height: 1.2; }
 .side a:not(.go) { color: inherit; }
 .slide .what { display: none; }
@@ -63,7 +64,7 @@ button, .go { font: inherit; color: inherit; background: none; border: 0; paddin
 .large .cover { left: 6vw; top: 7vh; right: 6vw; }
 .large .cover p { font-size: clamp(1.1rem, 2.6vmin, 1.6rem); }
 .large .cover .go { min-height: 60px; padding: 0 2.4rem; font-size: 1.25rem; margin-top: .6rem; }
-.large .stops button { font-size: clamp(.95rem, 2.2vmin, 1.2rem); padding-bottom: 1rem; }
+.large .stops button { font-size: clamp(.86rem, 2.2vmin, 1.2rem); padding-bottom: 1rem; }
 .large .stops time { display: block; opacity: .8; font-size: .9rem; }
 .large .on { --r: clamp(14px, 2.6vmin, 22px); --strip: clamp(110px, 21vh, 190px); --w: min(100vw - 17rem, (100vh - var(--strip)) * 16 / 9); }
 .large .on .land { height: calc(100vh - var(--w) * 9 / 16 - 2.6rem); }

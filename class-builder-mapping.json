@@ -110,7 +110,8 @@
       "narration": [
         "modules/05-evening/slides/minute.md",
         "modules/05-evening/slides/film.md"
-      ]
+      ],
+      "quiz": "modules/05-evening/quiz.json"
     },
     {
       "number": 6,
@@ -131,7 +132,8 @@
       "narration": [
         "modules/06-night/slides/minute.md",
         "modules/06-night/slides/film.md"
-      ]
+      ],
+      "quiz": "modules/06-night/quiz.json"
     }
   ]
 }

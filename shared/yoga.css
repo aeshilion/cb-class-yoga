@@ -47,7 +47,6 @@ button, .go { font: inherit; color: inherit; background: none; border: 0; paddin
 .side a:not(.go) { color: inherit; }
 .slide .what { display: none; }
 .credit, .care { display: none; font-size: .875rem; line-height: 1.4; }
-.sample { position: absolute; right: 0; top: 0; padding: .2rem .5rem; background: #C2185B; color: #fff; font-size: .8rem; font-weight: 700; z-index: 3; }
 
 .slide .on .land, .slide.on .land { height: 150px; }
 .slide .on { --r: 20px; }
@@ -56,7 +55,6 @@ button, .go { font: inherit; color: inherit; background: none; border: 0; paddin
 .slide .side { left: 1014px; top: 0; width: 266px; height: 570px; padding: .55rem 0 0 .45rem; justify-content: space-between; }
 .slide .side .go { margin: 0 .45rem .45rem 0; padding: 0; }
 
-.slide .on .sample ~ .side { padding-top: 1.5rem; }
 
 /* the same page in its own tab */
 .large .film-page { --r: clamp(26px, 5vmin, 44px); }
@@ -75,7 +73,6 @@ button, .go { font: inherit; color: inherit; background: none; border: 0; paddin
 .large .side .note:not(:empty) { margin-top: .8rem; font-size: 1.05rem; font-weight: 700; }
 .large .credit, .large .care { display: block; }
 .large .open { display: none; }
-.large .on .sample { top: auto; bottom: 0; right: 0; }
 @media (max-aspect-ratio: 1/1) {
   .large .on { --w: 100vw; --strip: calc(100vh - 100vw * 9 / 16 - 13rem); }
   .large .on .land { height: min(34rem, 100vh - 100vw * 9 / 16 - 13rem); }
@@ -140,7 +137,6 @@ button, .go { font: inherit; color: inherit; background: none; border: 0; paddin
 .phone .start-page .go { right: .6rem; top: .7rem; padding: 0 .8rem; }
 .phone .cover { left: .6rem; top: .4rem; right: .6rem; }
 .phone .cover .row { position: absolute; right: 0; top: 0; margin: 0; }
-.phone .sample { top: auto; bottom: 0; }
 .phone .cover h1 { font-size: 2.1rem; }
 .phone .film-page .land { height: 34%; }
 .phone .film-page .stops, .phone .cover span, .phone .open em, .phone .play { display: none; }

@@ -1,15 +1,10 @@
-// Writes the slides and the mapping from data/films.json: node tools/build.mjs [--final]
-// --final refuses sample data.
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+// Writes the slides and the mapping from data/films.json: node tools/build.mjs
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const repo = join(dirname(fileURLToPath(import.meta.url)), '..');
 const films = JSON.parse(readFileSync(join(repo, 'data/films.json'), 'utf8'));
-if (process.argv.includes('--final')) {
-  const open = films.filter((f) => f.sample || !existsSync(join(repo, 'modules', f.folder, 'quiz.json')));
-  if (open.length) { console.error(`sample chapters or no quiz: ${open.map((f) => f.folder).join(', ')}`); process.exit(1); }
-}
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 const json = (o) => JSON.stringify(o).replace(/</g, '\\u003c');
 const vars = (c) => Object.entries(c).map(([k, v]) => `--${k}:${v}`).join(';');
@@ -36,7 +31,7 @@ const land = '<svg viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden
 
 const filmSlide = (f) => page({ title: `${f.slot} · ${f.name}`, colors: f.colors, night: f.slot === 'Night', init: 'film', body: `<main class="film-page">
 <script type="application/json" id="film">${json({ id: f.id, title: f.title, minutes: f.minutes, chapters: f.chapters })}</script>
-${f.sample ? '<div class="sample">SAMPLE MAP</div>\n' : ''}<div class="cover">
+<div class="cover">
 <h1>${esc(f.name)}</h1>
 <p>${f.minutes} min. <span>${esc(f.line)}</span></p>
 <div class="row"><button class="go play" type="button">Play</button><a class="go quiet open" target="_blank" rel="noopener" href="film.html">Open <em>large </em>↗</a></div>
@@ -85,7 +80,6 @@ for (const f of films) {
   write(`${dir}/film.md`, `# ${f.name}\n\nThe higher the hill, the harder it gets. Tap a hill and the film jumps there.\n\nMove within what feels fine for you. If something hurts, stop.\n`);
 }
 
-const quiz = (f) => (existsSync(join(repo, 'modules', f.folder, 'quiz.json')) ? { quiz: `modules/${f.folder}/quiz.json` } : {});
 write('class-builder-mapping.json', JSON.stringify({
   schema: 'class-builder-mapping/1', type: 'sports', slug: 'yoga-around-the-clock',
   course: { title: 'Yoga Around the Clock', description: 'course.md', level: 'Beginner', language: 'en', free: true, lastUpdated: '2026-12-26', passingScorePercent: 60, image: 'assets/cover.png', setupRequirements: [] },
@@ -93,6 +87,6 @@ write('class-builder-mapping.json', JSON.stringify({
     { number: 1, id: '01-start', title: 'What time is it?', slides: ['modules/01-start/slides/start.html'], narration: ['modules/01-start/slides/start.md'] },
     ...films.map((f, i) => ({ number: i + 2, id: f.folder, title: `${f.slot}: ${f.name}`,
       slides: [`modules/${f.folder}/slides/minute.html`, { file: `modules/${f.folder}/slides/film.html`, sources: [{ title: `Film by Breathe and Flow on YouTube: ${f.title}`, url: watch(f) }] }],
-      narration: [`modules/${f.folder}/slides/minute.md`, `modules/${f.folder}/slides/film.md`], ...quiz(f) }))
+      narration: [`modules/${f.folder}/slides/minute.md`, `modules/${f.folder}/slides/film.md`], quiz: `modules/${f.folder}/quiz.json` }))
   ] }, null, 2) + '\n');
-console.log(`${films.length} films, ${films.filter((f) => f.sample).length} with sample chapters`);
+console.log(`${films.length} films`);

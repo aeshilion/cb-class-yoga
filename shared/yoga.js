@@ -31,9 +31,9 @@ function placeSun(x, height) {
 function film() {
   const data = JSON.parse($('#film').textContent), { chapters } = data, end = data.minutes * 60;
   const stops = [...document.querySelectorAll('.stops li')];
-  const ridge = drawHills(chapters.map((c) => 0.3 + c.effort * 0.06));
+  const ridge = drawHills(chapters.map((c) => 0.36 + c.effort * 0.05));
   const until = (i) => chapters[i + 1]?.start ?? end;
-  let frame = null, heard = false, played = false, now = -1, time = 0, waiting = 0;
+  let frame = null, heard = false, played = false, now = -1, time = 0, waiting = 0, loading = false, goal = null, checking = 0;
 
   function show(t) {
     time = t;
@@ -57,8 +57,10 @@ function film() {
   const tell = (func, ...args) => send({ event: 'command', func, args });
 
   function load(start) {
-    heard = played = false;
+    heard = played = loading = false;
+    goal = null;
     clearInterval(waiting);
+    clearTimeout(checking);
     frame?.remove();
     frame = document.createElement('iframe');
     frame.title = `Film: ${data.title}`;
@@ -71,7 +73,7 @@ function film() {
     waiting = setInterval(() => {
       if (!heard) send({ event: 'listening' });
       ticks++;
-      if (heard && !played && ticks > 10) note('Tap play in the film once.');
+      if (heard && !played && !loading && ticks > 14) note('Tap play in the film once.');
       if (!heard && ticks > 32) note("The film isn't answering.", true);
       if (played || ticks > 32) clearInterval(waiting);
     }, 250);
@@ -86,7 +88,15 @@ function film() {
       return note('The film needs the internet. The one-minute version works without it.');
     }
     note('');
-    if (frame && heard) { tell('seekTo', start, true); tell('playVideo'); return; }
+    if (frame && heard) {
+      goal = start;
+      tell('seekTo', start, true);
+      tell('playVideo');
+      // YouTube sometimes ignores a jump. Then the film is loaded again at the right place.
+      clearTimeout(checking);
+      checking = setTimeout(() => { if (goal !== null) load(goal); }, 2000);
+      return;
+    }
     $('main').classList.add('on');
     $('.screen').hidden = $('.side').hidden = false;
     $('.cover').hidden = true;
@@ -100,8 +110,12 @@ function film() {
     if (!heard) { heard = true; tell('addEventListener', 'onError'); }
     if (message.event === 'onError') return note("This film isn't available here right now.", true);
     const { currentTime, playerState } = message.info ?? {};
+    if (playerState != null) loading = playerState === 3;
     if (playerState === 1 && !played) { played = true; note(''); }
-    if (currentTime != null && (played || currentTime > 0)) show(currentTime);
+    if (currentTime == null || (!played && !currentTime)) return;
+    if (goal !== null && Math.abs(currentTime - goal) > 8) return;
+    goal = null;
+    show(currentTime);
   });
   addEventListener('online', () => { if (!frame) note('Back online. Tap a hill.'); });
 

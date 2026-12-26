@@ -64,9 +64,10 @@ button, .go { font: inherit; color: inherit; background: none; border: 0; paddin
 .large .cover p { font-size: clamp(1.1rem, 2.6vmin, 1.6rem); }
 .large .cover .go { min-height: 60px; padding: 0 2.4rem; font-size: 1.25rem; margin-top: .6rem; }
 .large .stops button { font-size: clamp(.86rem, 2.2vmin, 1.2rem); padding-bottom: 1rem; }
+.large .on .stops button { padding-bottom: .5rem; }
 .large .stops time { display: block; opacity: .8; font-size: .9rem; }
 .large .on { --r: clamp(14px, 2.6vmin, 22px); --strip: clamp(110px, 21vh, 190px); --w: min(100vw - 17rem, (100vh - var(--strip)) * 16 / 9); }
-.large .on .land { height: calc(100vh - var(--w) * 9 / 16 - 2.6rem); }
+.large .on .land { height: calc(100vh - var(--w) * 9 / 16 - .8rem); }
 .large .screen { width: var(--w); height: calc(var(--w) * 9 / 16); }
 .large .side { left: var(--w); right: 0; top: 0; height: calc(var(--w) * 9 / 16); padding: 1.6rem 1.5rem; gap: 1rem; }
 .large .side .now-name { font-size: 2.1rem; }

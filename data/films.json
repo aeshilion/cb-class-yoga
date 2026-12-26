@@ -20,7 +20,7 @@
   },
   "chapters": [
    {
-    "start": 156,
+    "start": 175,
     "label": "Sit",
     "name": "Sit and breathe",
     "what": "You sit cross-legged and slow your breathing.",
@@ -69,13 +69,14 @@
     "effort": 2
    },
    {
-    "start": 1401,
+    "start": 1402,
     "label": "Rest",
     "name": "Lie still",
     "what": "You lie flat, rest and slowly sit up.",
     "effort": 0
    }
-  ]
+  ],
+  "need": "You need nothing. A mat is nice."
  },
  {
   "folder": "03-midday",
@@ -98,7 +99,7 @@
   },
   "chapters": [
    {
-    "start": 42,
+    "start": 68,
     "label": "Fold",
     "name": "Fold while sitting",
     "what": "You cross your legs and walk your hands forward.",
@@ -119,14 +120,14 @@
     "effort": 5
    },
    {
-    "start": 780,
+    "start": 802,
     "label": "Plank",
     "name": "Plank and lift",
     "what": "A plank, then a few small lifts on your front.",
     "effort": 6
    },
    {
-    "start": 898,
+    "start": 922,
     "label": "Again",
     "name": "Switch sides",
     "what": "The same lunges on the other side.",
@@ -153,7 +154,8 @@
     "what": "You let your knees fall open and rest.",
     "effort": 0
    }
-  ]
+  ],
+  "need": "You need a mat. Books and a belt help."
  },
  {
   "folder": "04-afternoon",
@@ -162,7 +164,7 @@
   "id": "Eu79LgIy2PE",
   "title": "Slow Down and Feel How Hard Balance Can Be",
   "minutes": 34,
-  "line": "Wobbling is allowed.",
+  "line": "The hard one. Wobbling is allowed.",
   "colors": {
    "sky": "#EAD9A6",
    "land": "#4A5233",
@@ -176,62 +178,64 @@
   },
   "chapters": [
    {
-    "start": 88,
+    "start": 103,
     "label": "Rest",
     "name": "Rest and breathe",
     "what": "You rest on your knees with arms stretched forward.",
     "effort": 1
    },
    {
-    "start": 193,
+    "start": 213,
     "label": "Wrists",
     "name": "Wake the wrists",
     "what": "You warm up your wrists on hands and knees.",
     "effort": 3
    },
    {
-    "start": 360,
+    "start": 395,
     "label": "Wobble",
     "name": "Start balancing",
     "what": "From downward dog you balance, fold and lunge.",
     "effort": 7
    },
    {
-    "start": 698,
+    "start": 735,
     "label": "Planks",
     "name": "Plank and twist",
     "what": "Side planks with hip dips, then a seated twist.",
     "effort": 8
    },
    {
-    "start": 893,
+    "start": 925,
     "label": "Stand",
     "name": "Stand and flow",
     "what": "You stand on one leg, then flow through planks.",
     "effort": 8
    },
    {
-    "start": 1086,
+    "start": 989,
     "label": "Again",
     "name": "Switch sides",
     "what": "The balance sequence again, on the other side.",
     "effort": 7
    },
    {
-    "start": 1608,
+    "start": 1660,
     "label": "Hips",
     "name": "Lift your hips",
     "what": "You lift your hips from sitting and from lying.",
     "effort": 6
    },
    {
-    "start": 1798,
+    "start": 1860,
     "label": "Sit",
     "name": "Sit in silence",
     "what": "You sit still and follow your breath.",
     "effort": 0
    }
-  ]
+  ],
+  "need": "The hard one. You need a mat.",
+  "note": "This is the most demanding film of the five: side planks, balancing on one leg, planks. Too much today? Tap the next hill. Your wrists may take a break whenever they want."
  },
  {
   "folder": "05-evening",
@@ -254,62 +258,63 @@
   },
   "chapters": [
    {
-    "start": 57,
+    "start": 73,
     "label": "Arrive",
     "name": "Arrive on back",
     "what": "You lie down and slow your breathing.",
     "effort": 0
    },
    {
-    "start": 197,
+    "start": 198,
     "label": "Twist",
     "name": "Lift and twist",
     "what": "You lift your hips, then roll your knees sideways.",
     "effort": 2
    },
    {
-    "start": 323,
+    "start": 324,
     "label": "Warm",
     "name": "Warm the back",
     "what": "On hands and knees you loosen wrists and back.",
     "effort": 3
    },
    {
-    "start": 581,
+    "start": 628,
     "label": "Lunge",
     "name": "Lunge and balance",
     "what": "You lunge, twist, squat sideways and sit low.",
     "effort": 6
    },
    {
-    "start": 1004,
+    "start": 1005,
     "label": "Again",
     "name": "Switch sides",
     "what": "The standing sequence again, on the other side.",
     "effort": 6
    },
    {
-    "start": 1249,
+    "start": 1250,
     "label": "Fold",
     "name": "Sit and fold",
     "what": "You lift from sitting, then fold over your legs.",
     "effort": 4
    },
    {
-    "start": 1513,
+    "start": 1568,
     "label": "Rest",
     "name": "Rest flat",
     "what": "You hug your knees, then lie still.",
     "effort": 0
    },
    {
-    "start": 1920,
+    "start": 1968,
     "label": "Sit",
     "name": "Sit in silence",
     "what": "You sit and notice the air at your nose.",
     "effort": 0
    }
-  ]
+  ],
+  "need": "You need a mat. A few books help."
  },
  {
   "folder": "06-night",
@@ -332,54 +337,56 @@
   },
   "chapters": [
    {
-    "start": 124,
+    "start": 193,
     "label": "Wall",
     "name": "Legs up wall",
     "what": "You rest your legs up the wall and breathe.",
     "effort": 1
    },
    {
-    "start": 602,
+    "start": 688,
     "label": "Open",
     "name": "Open on pillows",
     "what": "You lie back on a pillow and let your knees open.",
     "effort": 0
    },
    {
-    "start": 916,
+    "start": 958,
     "label": "Hug",
     "name": "Hug the pillow",
     "what": "You lay your chest on pillows in a soft twist.",
     "effort": 1
    },
    {
-    "start": 1075,
+    "start": 1113,
     "label": "Again",
     "name": "Other side",
     "what": "The same soft twist on the other side.",
     "effort": 1
    },
    {
-    "start": 1276,
+    "start": 1290,
     "label": "Circle",
     "name": "Move gently",
     "what": "You circle your hips, round your back and fold.",
     "effort": 2
    },
    {
-    "start": 1410,
+    "start": 1423,
     "label": "Belly",
     "name": "Rest on belly",
     "what": "You lie on your front, forehead on your hands.",
     "effort": 0
    },
    {
-    "start": 1480,
+    "start": 1528,
     "label": "Rest",
     "name": "Lie still",
     "what": "You lie on your back and let everything be heavy.",
     "effort": 0
    }
-  ]
+  ],
+  "need": "You need pillows and a free wall.",
+  "note": "No free wall? Stacked pillows do the job."
  }
 ]

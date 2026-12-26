@@ -33,7 +33,7 @@ const filmSlide = (f) => page({ title: `${f.slot} · ${f.name}`, colors: f.color
 <script type="application/json" id="film">${json({ id: f.id, title: f.title, minutes: f.minutes, chapters: f.chapters })}</script>
 <div class="cover">
 <h1>${esc(f.name)}</h1>
-<p>${f.minutes} min. <span>${esc(f.line)}</span></p>
+<p>${f.minutes} min. <span>${esc(f.need)}</span></p>
 <div class="row"><button class="go play" type="button">Play</button><a class="go quiet open" target="_blank" rel="noopener" href="film.html">Open <em>large </em>↗</a></div>
 </div>
 <div class="screen" hidden></div>
@@ -77,12 +77,12 @@ for (const f of films) {
   write(`${dir}/minute.html`, minuteSlide(f));
   write(`${dir}/minute.md`, `# The 60-second version\n\n${f.minute.text}\n`);
   write(`${dir}/film.html`, filmSlide(f));
-  write(`${dir}/film.md`, `# ${f.name}\n\nThe higher the hill, the harder it gets. Tap a hill and the film jumps there.\n\nMove within what feels fine for you. If something hurts, stop.\n`);
+  write(`${dir}/film.md`, `# ${f.name}\n\nThe higher the hill, the harder it gets. Tap a hill and the film jumps there. Play skips the introduction. The whole film is in its own timeline.\n\n${f.note ? `${f.note}\n\n` : ''}Move within what feels fine for you. If something hurts, stop.\n`);
 }
 
 write('class-builder-mapping.json', JSON.stringify({
   schema: 'class-builder-mapping/1', type: 'sports', slug: 'yoga-around-the-clock',
-  course: { title: 'Yoga Around the Clock', description: 'course.md', level: 'Beginner', language: 'en', free: true, lastUpdated: '2026-12-26', passingScorePercent: 60, image: 'assets/cover.png', setupRequirements: [] },
+  course: { title: 'Yoga Around the Clock', description: 'course.md', level: 'Mixed', language: 'en', free: true, lastUpdated: '2026-12-26', passingScorePercent: 60, image: 'assets/cover.png', setupRequirements: [] },
   modules: [
     { number: 1, id: '01-start', title: 'What time is it?', slides: ['modules/01-start/slides/start.html'], narration: ['modules/01-start/slides/start.md'] },
     ...films.map((f, i) => ({ number: i + 2, id: f.folder, title: `${f.slot}: ${f.name}`,

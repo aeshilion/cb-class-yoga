@@ -28,7 +28,8 @@ button, .go { font: inherit; color: inherit; background: none; border: 0; paddin
 .film-page { --r: 1.3rem; }
 .film-page .land { height: 52%; transition: height .7s cubic-bezier(.3, 0, .1, 1); }
 .film-page .sun { transition: width .7s, height .7s; }
-.cover { position: absolute; left: 1.4rem; top: 1rem; right: 1.4rem; }
+.cover { z-index: 2; pointer-events: none; position: absolute; left: 1.4rem; top: 1rem; right: 1.4rem; }
+.cover .go { pointer-events: auto; }
 .cover p { margin-top: .35rem; }
 .cover .row { display: flex; gap: .5rem; margin-top: .7rem; }
 .stops { position: absolute; inset: 0; display: flex; list-style: none; padding: 0; }

@@ -64,14 +64,25 @@ button, .go { font: inherit; color: inherit; background: none; border: 0; paddin
 .filmed .words, .filmed .go { z-index: 2; }
 .filmed.playing .go { color: var(--ink); opacity: 1; }
 .made { position: absolute; right: .7rem; bottom: .35rem; font-size: .5rem; color: #F6F1E7; z-index: 2; }
+/* on a dark wall the colours lie on top, so the sun stays bright */
+.minute-page.dim .land { mix-blend-mode: normal; opacity: .85; }
+.dim.playing .go { color: #F6F1E7; }
 @media (max-aspect-ratio: 1/1) {
-  .large:has(.filmed) { font-size: 6vw; --sky: #96968F !important; }
+  .large:has(.filmed) { font-size: 6vw; --sky: var(--wall) !important; }
   .filmed .words { left: 1rem; right: 1rem; }
   .filmed .word { margin-top: 0; }
   .filmed .go { left: 1rem; }
-  .minute-page.filmed .land { inset: 50% 76% 18% 4%; }
-  .filmed .land svg { display: none; }
-  .woman { inset: 15% 0 0; height: 85%; mask-image: linear-gradient(transparent, #000 4%); }
+  .woman { inset: auto 0 0; mask-image: linear-gradient(transparent, #000 4%); }
+  /* wide moves: the whole body fits, hills and sun move above her */
+  .wide .words { color: var(--top, var(--ink)); }
+  .wide .woman { bottom: 4rem; height: min(128vw, 60%); object-position: 74% 100%; }
+  .wide::after { content: ""; position: absolute; inset: auto 0 0; height: 4rem; background: var(--land); }
+  .wide.playing .go { color: #F6F1E7; }
+  .minute-page.wide .land { inset: 20% 5% calc(min(128vw, 60%) + 2.6rem); mix-blend-mode: normal; opacity: 1; }
+  /* tall move: she fills the height, the sun climbs beside her */
+  .filmed:not(.wide) .woman { height: 85%; }
+  .minute-page.filmed:not(.wide) .land { inset: 50% 76% 18% 4%; }
+  .filmed:not(.wide) .land svg { display: none; }
 }
 
 /* the opening */

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" class="slide" style="--sky:#EAD9A6;--land:#4A5233;--sun:#D98A1F;--ink:#1B1F24">
+<html lang="en" class="slide" style="--sky:#EAD9A6;--land:#4A5233;--sun:#D98A1F;--ink:#1B1F24;--wall:#776B5B;--top:#F6F1E7">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -8,11 +8,12 @@
 <script src="../../../shared/yoga.js"></script>
 </head>
 <body>
-<main class="minute-page">
+<main class="minute-page filmed wide">
 <script type="application/json" id="move">{"slot":"Afternoon","minute":{"up":"One foot","down":"Both feet"}}</script>
 <div class="words"><div class="ask"><h1>Steady</h1><p>Lean onto one foot as the sun climbs, come back as it sinks. Next time the other foot.</p></div><p class="word" aria-live="polite" hidden></p></div>
 <div class="land"><div class="sun"></div><svg viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 100V60H1000V100Z"/></svg></div>
-<svg class="figure" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMax meet" aria-hidden="true"></svg>
+<video class="woman" src="../../../shared/afternoon.mp4" muted playsinline loop preload="auto" aria-hidden="true"></video>
+<p class="made">Made with AI</p>
 <button class="go" type="button">Start</button>
 </main>
 <script>minute();</script>

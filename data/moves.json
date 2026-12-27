@@ -8,12 +8,15 @@
    "sky": "#F4C9A8",
    "land": "#2F4A4A",
    "sun": "#E8552D",
-   "ink": "#1B1F24"
+   "ink": "#1B1F24",
+   "wall": "#84837A"
   },
   "up": "Arms up",
   "down": "And down",
   "text": "Sit down. Arms float up as the sun climbs and sink with it. That is all.",
-  "how": "You sit with crossed legs. A chair is fine too. Breathe in while your arms float up at the sides, breathe out while they sink."
+  "how": "You sit with crossed legs. A chair is fine too. Breathe in while your arms float up at the sides, breathe out while they sink.",
+  "film": "dawn.mp4",
+  "wide": true
  },
  {
   "folder": "03-midday",
@@ -24,7 +27,8 @@
    "sky": "#BFDDE6",
    "land": "#2E5A4E",
    "sun": "#F2B91D",
-   "ink": "#1B1F24"
+   "ink": "#1B1F24",
+   "wall": "#94968C"
   },
   "up": "Reach up",
   "down": "Sit back",
@@ -41,12 +45,16 @@
    "sky": "#EAD9A6",
    "land": "#4A5233",
    "sun": "#D98A1F",
-   "ink": "#1B1F24"
+   "ink": "#1B1F24",
+   "wall": "#776B5B",
+   "top": "#F6F1E7"
   },
   "up": "One foot",
   "down": "Both feet",
   "text": "Lean onto one foot as the sun climbs, come back as it sinks. Next time the other foot.",
-  "how": "The other foot leaves the floor and both arms go out to the sides. Stand next to a wall or a chair, so you can hold on."
+  "how": "The other foot leaves the floor and both arms go out to the sides. Stand next to a wall or a chair, so you can hold on.",
+  "film": "afternoon.mp4",
+  "wide": true
  },
  {
   "folder": "05-evening",
@@ -58,12 +66,17 @@
    "land": "#2B2F3A",
    "sun": "#F6E3C5",
    "ink": "#1B1F24",
-   "legs": "#E9A23B"
+   "legs": "#E9A23B",
+   "wall": "#837465",
+   "top": "#F6F1E7"
   },
   "up": "Sink",
   "down": "Get round",
   "text": "On hands and knees. Let your back sink, then make it round like a cat.",
-  "how": "Breathe in and look up a little while your back sinks. Breathe out the long way and push your back up. Hands and knees stay where they are."
+  "how": "Breathe in and look up a little while your back sinks. Breathe out the long way and push your back up. Hands and knees stay where they are.",
+  "film": "evening.mp4",
+  "wide": true,
+  "dim": true
  },
  {
   "folder": "06-night",
@@ -75,11 +88,15 @@
    "land": "#0C1422",
    "sun": "#EDE6D6",
    "ink": "#F6F1E7",
-   "legs": "#8FA6D8"
+   "legs": "#8FA6D8",
+   "wall": "#454B51"
   },
   "up": "Breathe in",
   "down": "Knees closer",
   "text": "Lie on your back, on your bed if you like. Breathe out and let your knees come closer.",
-  "how": "Breathe in, and your feet go back to the floor. Breathe out, and your hands bring your knees closer. When the minute is over, stay a little longer."
+  "how": "Breathe in, and your feet go back to the floor. Breathe out, and your hands bring your knees closer. When the minute is over, stay a little longer.",
+  "film": "night.mp4",
+  "wide": true,
+  "dim": true
  }
 ]

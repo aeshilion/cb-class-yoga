@@ -27,7 +27,7 @@ ${body}
 `;
 const land = '<svg viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 100V60H1000V100Z"/></svg>';
 
-const minuteSlide = (f) => page({ title: `${f.slot} · ${f.name}`, colors: f.colors, night: f.slot === 'Night', init: 'minute', body: `<main class="minute-page${f.film ? ' filmed' : ''}">
+const minuteSlide = (f) => page({ title: `${f.slot} · ${f.name}`, colors: f.colors, night: f.slot === 'Night', init: 'minute', body: `<main class="minute-page${f.film ? ' filmed' : ''}${f.wide ? ' wide' : ''}${f.dim ? ' dim' : ''}">
 <script type="application/json" id="move">${json({ slot: f.slot, minute: { up: f.up, down: f.down } })}</script>
 <div class="words"><div class="ask"><h1>${esc(f.name)}</h1><p>${esc(f.text)}</p></div><p class="word" aria-live="polite" hidden></p></div>
 <div class="land"><div class="sun"></div>${land}</div>

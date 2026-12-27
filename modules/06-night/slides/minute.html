@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" class="slide night" style="--sky:#16233A;--land:#0C1422;--sun:#EDE6D6;--ink:#F6F1E7;--legs:#8FA6D8">
+<html lang="en" class="slide night" style="--sky:#16233A;--land:#0C1422;--sun:#EDE6D6;--ink:#F6F1E7;--legs:#8FA6D8;--wall:#454B51">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -8,11 +8,12 @@
 <script src="../../../shared/yoga.js"></script>
 </head>
 <body>
-<main class="minute-page">
+<main class="minute-page filmed wide dim">
 <script type="application/json" id="move">{"slot":"Night","minute":{"up":"Breathe in","down":"Knees closer"}}</script>
 <div class="words"><div class="ask"><h1>Let go</h1><p>Lie on your back, on your bed if you like. Breathe out and let your knees come closer.</p></div><p class="word" aria-live="polite" hidden></p></div>
 <div class="land"><div class="sun"></div><svg viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 100V60H1000V100Z"/></svg></div>
-<svg class="figure" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMax meet" aria-hidden="true"></svg>
+<video class="woman" src="../../../shared/night.mp4" muted playsinline loop preload="auto" aria-hidden="true"></video>
+<p class="made">Made with AI</p>
 <button class="go" type="button">Start</button>
 </main>
 <script>minute();</script>

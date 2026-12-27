@@ -59,17 +59,19 @@ button, .go { font: inherit; color: inherit; background: none; border: 0; paddin
 
 /* the same minute with a filmed woman: hills and sun are painted on the wall beside her */
 .woman { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 68% 100%; pointer-events: none; }
-.filmed .land { inset: 43% 53% 16.6% 3%; height: auto; mix-blend-mode: multiply; opacity: .88; z-index: 1; }
+.minute-page.filmed .land { inset: 43% 53% 16.6% 3%; height: auto; mix-blend-mode: multiply; opacity: .88; z-index: 1; }
 .filmed .word { font-size: 2.2rem; }
 .filmed .words, .filmed .go { z-index: 2; }
 .filmed.playing .go { color: var(--ink); opacity: 1; }
 .made { position: absolute; right: .7rem; bottom: .35rem; font-size: .5rem; color: #F6F1E7; z-index: 2; }
 @media (max-aspect-ratio: 1/1) {
-  .large:has(.filmed) { font-size: 6vw; }
+  .large:has(.filmed) { font-size: 6vw; --sky: #96968F !important; }
   .filmed .words { left: 1rem; right: 1rem; }
   .filmed .word { margin-top: 0; }
   .filmed .go { left: 1rem; }
-  .filmed .land { display: none; }
+  .minute-page.filmed .land { inset: 50% 76% 18% 4%; }
+  .filmed .land svg { display: none; }
+  .woman { inset: 15% 0 0; height: 85%; mask-image: linear-gradient(transparent, #000 4%); }
 }
 
 /* the opening */
@@ -97,7 +99,8 @@ button, .go { font: inherit; color: inherit; background: none; border: 0; paddin
 .phone .start-page .sub { display: none; }
 .phone .start-page .go { right: .6rem; top: .7rem; padding: 0 .8rem; }
 .phone .minute-page .words { left: .6rem; top: .5rem; right: .4rem; }
-.phone .minute-page .land { height: 50%; }
+.phone .minute-page:not(.filmed) .land { height: 50%; }
 .phone .minute-page .go { left: .6rem; bottom: .05rem; padding: 0 1rem; }
+.phone .filmed.playing .go { transform: translateY(36px); }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

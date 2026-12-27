@@ -98,20 +98,24 @@ function figure(slot) {
 
 // ---------- one minute: six hills, four seconds up, six seconds down ----------
 function minute() {
-  const data = JSON.parse($('#move').textContent), LOW = 0.52, HIGH = 0.92, UP = 0.4, EDGE = 0.08; // a flat edge, so the whole sun is in the picture
+  const film = $('.woman'), data = JSON.parse($('#move').textContent), LOW = film ? 0.16 : 0.52, HIGH = film ? 0.72 : 0.92, UP = 0.4, EDGE = 0.08; // a flat edge, so the whole sun is in the picture
   const wave = (x) => {
     const p = (x * 6) % 1, t = p < UP ? p / UP : 1 - (p - UP) / (1 - UP);
     return mix(LOW, HIGH, x >= 1 ? 0 : (1 - Math.cos(t * Math.PI)) / 2);
   };
-  const points = Array.from({ length: 361 }, (_, i) => `${(i / 360 * 1000).toFixed(1)} ${(100 - wave(Math.min(Math.max((i / 360 - EDGE) / (1 - 2 * EDGE), 0), 1)) * 100).toFixed(2)}`);
+  const points = Array.from({ length: 361 }, (_, i) => {
+    const x = i / 360, foot = film ? Math.min(1, x / EDGE, (1 - x) / EDGE) : 1; // on a wall the hills run out at both ends
+    return `${(x * 1000).toFixed(1)} ${(100 - wave(Math.min(Math.max((x - EDGE) / (1 - 2 * EDGE), 0), 1)) * foot * (2 - foot) * 100).toFixed(2)}`;
+  });
   $('.land path').setAttribute('d', `M0 100L${points.join('L')}L1000 100Z`);
-  const button = $('.go'), pose = figure(data.slot), ask = $('.ask'), word = $('.word');
-  let began = 0, raf = 0, said = '';
+  const button = $('.go'), pose = film ? () => {} : figure(data.slot), ask = $('.ask'), word = $('.word');
+  let began = 0, raf = 0, said = '', rounds = 0, last = 0;
 
   function say(text) { if (text !== said) word.textContent = said = text; }
   function stop(done) {
     cancelAnimationFrame(raf);
     began = 0;
+    if (film) { film.pause(); film.currentTime = 0; }
     $('main').classList.remove('playing');
     ask.hidden = !!done;
     word.hidden = true;
@@ -120,18 +124,26 @@ function minute() {
   }
   function tick(t) {
     if (!began) return;
-    const x = (t - began) / 60000;
+    let x = (t - began) / 60000;
+    if (film && !calm) { // the film is the clock: words, sun and woman cannot drift apart
+      if (film.currentTime < last - 1) rounds++;
+      last = film.currentTime;
+      x = (rounds * film.duration + last) / 60 || 0;
+    }
     if (x >= 1) return stop(true);
     // With reduced motion there are two pictures per breath, one for each word.
     const breath = Math.floor(x * 6), inhale = (x * 6) % 1 < UP, shown = calm ? (breath + (inhale ? UP : 1)) / 6 : x;
     placeSun(mix(EDGE, 1 - EDGE, shown), wave(shown));
     pose((wave(shown) - LOW) / (HIGH - LOW), breath);
+    if (film && calm) { const still = (breath * 10 + (inhale ? UP * 10 : 0)) % film.duration; if (Math.abs(film.currentTime - still) > 0.1 && !film.seeking) film.currentTime = still; }
     say(inhale ? data.minute.up : data.minute.down);
     raf = requestAnimationFrame(tick);
   }
   $('main').addEventListener('click', () => {
     if (began) return stop(false);
     began = performance.now();
+    rounds = last = 0;
+    if (film && !calm) film.play();
     said = '';
     $('main').classList.add('playing');
     ask.hidden = true;

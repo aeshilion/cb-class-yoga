@@ -27,11 +27,12 @@ ${body}
 `;
 const land = '<svg viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 100V60H1000V100Z"/></svg>';
 
-const minuteSlide = (f) => page({ title: `${f.slot} · ${f.name}`, colors: f.colors, night: f.slot === 'Night', init: 'minute', body: `<main class="minute-page">
+const minuteSlide = (f) => page({ title: `${f.slot} · ${f.name}`, colors: f.colors, night: f.slot === 'Night', init: 'minute', body: `<main class="minute-page${f.film ? ' filmed' : ''}">
 <script type="application/json" id="move">${json({ slot: f.slot, minute: { up: f.up, down: f.down } })}</script>
 <div class="words"><div class="ask"><h1>${esc(f.name)}</h1><p>${esc(f.text)}</p></div><p class="word" aria-live="polite" hidden></p></div>
 <div class="land"><div class="sun"></div>${land}</div>
-<svg class="figure" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMax meet" aria-hidden="true"></svg>
+${f.film ? `<video class="woman" src="../../../shared/${f.film}" muted playsinline loop preload="auto" aria-hidden="true"></video>
+<p class="made">Made with AI</p>` : '<svg class="figure" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMax meet" aria-hidden="true"></svg>'}
 <button class="go" type="button">Start</button>
 </main>` });
 

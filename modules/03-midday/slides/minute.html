@@ -8,11 +8,12 @@
 <script src="../../../shared/yoga.js"></script>
 </head>
 <body>
-<main class="minute-page">
+<main class="minute-page filmed">
 <script type="application/json" id="move">{"slot":"Midday","minute":{"up":"Reach up","down":"Sit back"}}</script>
 <div class="words"><div class="ask"><h1>Unstick</h1><p>Stand up. Reach for the sun as it climbs. As it sinks, sit back on a chair that is not there.</p></div><p class="word" aria-live="polite" hidden></p></div>
 <div class="land"><div class="sun"></div><svg viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 100V60H1000V100Z"/></svg></div>
-<svg class="figure" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMax meet" aria-hidden="true"></svg>
+<video class="woman" src="../../../shared/midday.mp4" muted playsinline loop preload="auto" aria-hidden="true"></video>
+<p class="made">Made with AI</p>
 <button class="go" type="button">Start</button>
 </main>
 <script>minute();</script>

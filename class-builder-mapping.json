@@ -8,7 +8,7 @@
     "level": "Mixed",
     "language": "en",
     "free": true,
-    "lastUpdated": "2026-12-26",
+    "lastUpdated": "2026-12-27",
     "passingScorePercent": 60,
     "image": "assets/cover.png",
     "setupRequirements": []
@@ -30,20 +30,10 @@
       "id": "02-dawn",
       "title": "Dawn: Begin",
       "slides": [
-        "modules/02-dawn/slides/minute.html",
-        {
-          "file": "modules/02-dawn/slides/film.html",
-          "sources": [
-            {
-              "title": "Film by Breathe and Flow on YouTube: You Can Start Yoga Without Knowing a Single Pose",
-              "url": "https://www.youtube.com/watch?v=Ytdf3ZQmnzo"
-            }
-          ]
-        }
+        "modules/02-dawn/slides/minute.html"
       ],
       "narration": [
-        "modules/02-dawn/slides/minute.md",
-        "modules/02-dawn/slides/film.md"
+        "modules/02-dawn/slides/minute.md"
       ],
       "quiz": "modules/02-dawn/quiz.json"
     },
@@ -52,20 +42,10 @@
       "id": "03-midday",
       "title": "Midday: Unstick",
       "slides": [
-        "modules/03-midday/slides/minute.html",
-        {
-          "file": "modules/03-midday/slides/film.html",
-          "sources": [
-            {
-              "title": "Film by Breathe and Flow on YouTube: Tight Hips Don't Have to Keep You Out of Yoga",
-              "url": "https://www.youtube.com/watch?v=wCUI1bwlJqA"
-            }
-          ]
-        }
+        "modules/03-midday/slides/minute.html"
       ],
       "narration": [
-        "modules/03-midday/slides/minute.md",
-        "modules/03-midday/slides/film.md"
+        "modules/03-midday/slides/minute.md"
       ],
       "quiz": "modules/03-midday/quiz.json"
     },
@@ -74,20 +54,10 @@
       "id": "04-afternoon",
       "title": "Afternoon: Steady",
       "slides": [
-        "modules/04-afternoon/slides/minute.html",
-        {
-          "file": "modules/04-afternoon/slides/film.html",
-          "sources": [
-            {
-              "title": "Film by Breathe and Flow on YouTube: Slow Down and Feel How Hard Balance Can Be",
-              "url": "https://www.youtube.com/watch?v=Eu79LgIy2PE"
-            }
-          ]
-        }
+        "modules/04-afternoon/slides/minute.html"
       ],
       "narration": [
-        "modules/04-afternoon/slides/minute.md",
-        "modules/04-afternoon/slides/film.md"
+        "modules/04-afternoon/slides/minute.md"
       ],
       "quiz": "modules/04-afternoon/quiz.json"
     },
@@ -96,20 +66,10 @@
       "id": "05-evening",
       "title": "Evening: Slow down",
       "slides": [
-        "modules/05-evening/slides/minute.html",
-        {
-          "file": "modules/05-evening/slides/film.html",
-          "sources": [
-            {
-              "title": "Film by Breathe and Flow on YouTube: You Can Slow Down Without Doing Nothing",
-              "url": "https://www.youtube.com/watch?v=nOf9k9rzrH0"
-            }
-          ]
-        }
+        "modules/05-evening/slides/minute.html"
       ],
       "narration": [
-        "modules/05-evening/slides/minute.md",
-        "modules/05-evening/slides/film.md"
+        "modules/05-evening/slides/minute.md"
       ],
       "quiz": "modules/05-evening/quiz.json"
     },
@@ -118,20 +78,10 @@
       "id": "06-night",
       "title": "Night: Let go",
       "slides": [
-        "modules/06-night/slides/minute.html",
-        {
-          "file": "modules/06-night/slides/film.html",
-          "sources": [
-            {
-              "title": "Film by Breathe and Flow on YouTube: Stop Trying So Hard to Relax Before Bed",
-              "url": "https://www.youtube.com/watch?v=dMqeBR1UuDk"
-            }
-          ]
-        }
+        "modules/06-night/slides/minute.html"
       ],
       "narration": [
-        "modules/06-night/slides/minute.md",
-        "modules/06-night/slides/film.md"
+        "modules/06-night/slides/minute.md"
       ],
       "quiz": "modules/06-night/quiz.json"
     }

@@ -1,35 +1,24 @@
 [
   {
     "kind": "Final",
-    "questionText": "Plank gets too much. What does the teacher say?",
+    "questionText": "Hands and knees stay on the floor. What moves?",
     "options": [
-      "Hold it. Grit your teeth.",
-      "Nobody needs to be a hero. Knees down is fine.",
-      "Call a friend to finish it"
+      "The floor",
+      "Your back",
+      "The furniture"
     ],
     "correctIndex": 1,
-    "explanation": "Knees may go down whenever you like."
+    "explanation": "It sinks when you breathe in and gets round when you breathe out."
   },
   {
     "kind": "Final",
-    "questionText": "How does this class start?",
+    "questionText": "Which animal does the round back look like?",
     "options": [
-      "Lying on your back, knees bent",
-      "With twenty push-ups",
-      "On one leg, eyes closed"
+      "A cat",
+      "A goldfish",
+      "A giraffe"
     ],
     "correctIndex": 0,
-    "explanation": "You start lying down. Good first move."
-  },
-  {
-    "kind": "Final",
-    "questionText": "And how does it end?",
-    "options": [
-      "With a race to the sofa",
-      "With a loud cheer",
-      "Sitting, following your breath"
-    ],
-    "correctIndex": 2,
-    "explanation": "The last minutes are quiet: you sit and follow your breath."
+    "explanation": "A cat that has just got up."
   }
 ]

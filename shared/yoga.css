@@ -2,6 +2,8 @@
    Inside the class player a slide is 1280 x 720 px drawn at about a third of its size, so 1rem there is 45 px. */
 :root { --k: 1; font-size: 16px; }
 :root.slide { --k: 2.8; font-size: 45px; }
+/* in a tab of its own: the same picture, as large as the window */
+:root.large { font-size: min(3.5vw, 6.2vh); }
 :root.slide.phone { --k: 4.7; font-size: 76px; }
 * { box-sizing: border-box; margin: 0; }
 html, body { height: 100%; }
@@ -11,7 +13,6 @@ h1, .word { font: 700 3.1rem/1 ui-serif, "New York", Georgia, serif; letter-spac
 button, .go { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
 :focus-visible { outline: calc(3px * var(--k)) solid var(--ink); outline-offset: calc(-3px * var(--k)); }
 .go { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; padding: 0 1.4rem; background: var(--land); color: #F6F1E7; font-weight: 650; text-decoration: none; white-space: pre; }
-.open em { font-style: normal; }
 .go.quiet { background: none; color: var(--ink); padding: 0 .9rem; }
 .go:focus-visible { outline-color: var(--sun); }
 .night .go:not(.quiet) { background: var(--sun); color: var(--land); }
@@ -24,87 +25,13 @@ button, .go { font: inherit; color: inherit; background: none; border: 0; paddin
 .land path { fill: var(--land); }
 .sun { position: absolute; width: calc(var(--r) * 2); height: calc(var(--r) * 2); margin: 0 0 calc(var(--r) * -.35) calc(var(--r) * -1); border-radius: 50%; background: var(--sun); }
 
-/* film */
-.film-page { --r: 1.3rem; }
-.film-page .land { height: 52%; transition: height .7s cubic-bezier(.3, 0, .1, 1); }
-.film-page .sun { transition: width .7s, height .7s; }
-.cover { z-index: 2; pointer-events: none; position: absolute; left: 1.4rem; top: 1rem; right: 1.4rem; }
-.cover .go { pointer-events: auto; }
-.cover p { margin-top: .35rem; }
-.cover .row { display: flex; gap: .5rem; margin-top: .7rem; }
-.stops { position: absolute; inset: 0; display: flex; list-style: none; padding: 0; }
-.stops li { flex: 1 1 0; min-width: 0; }
-.stops button { width: 100%; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; padding-bottom: .4rem; color: #F6F1E7; font-weight: 600; font-size: .86rem; line-height: 1.15; }
-.stops button:focus-visible { outline-color: var(--sun); }
-.stops time { display: none; font-weight: 500; font-variant-numeric: tabular-nums; }
-.on .stops button { opacity: .72; }
-.on .stops .now button { opacity: 1; font-weight: 750; }
-.screen { position: absolute; left: 0; top: 0; background: #000; }
-.screen:empty { background: var(--land); }
-.screen iframe { position: absolute; left: 0; top: 0; border: 0; width: calc(100% / var(--k)); height: calc(100% / var(--k)); transform: scale(var(--k)); transform-origin: 0 0; }
-.side { position: absolute; display: flex; flex-direction: column; }
-.side .now-name { font: 700 1.02rem/1.05 ui-serif, "New York", Georgia, serif; }
-.side .note { font-size: .86rem; line-height: 1.2; }
-.side a:not(.go) { color: inherit; }
-.slide .what { display: none; }
-.credit, .care { display: none; font-size: .875rem; line-height: 1.4; }
-
-.slide .on .land, .slide.on .land { height: 150px; }
-.slide .on { --r: 20px; }
-.slide .on .stops button { padding-bottom: .1rem; }
-.slide .screen { width: 1014px; height: 570px; }
-.slide .side { left: 1014px; top: 0; width: 266px; height: 570px; padding: .55rem 0 0 .45rem; justify-content: space-between; }
-.slide .side .go { margin: 0 .45rem .45rem 0; padding: 0; }
-
-
-/* the same page in its own tab */
-.large .film-page { --r: clamp(26px, 5vmin, 44px); }
-.large h1 { font-size: clamp(3.5rem, 13vmin, 8rem); }
-.large .cover { left: 6vw; top: 7vh; right: 6vw; }
-.large .cover p { font-size: clamp(1.1rem, 2.6vmin, 1.6rem); }
-.large .cover .go { min-height: 60px; padding: 0 2.4rem; font-size: 1.25rem; margin-top: .6rem; }
-.large .stops button { font-size: clamp(.86rem, 2.2vmin, 1.2rem); padding-bottom: 1rem; }
-.large .on .stops button { padding-bottom: .5rem; }
-.large .stops time { display: block; opacity: .8; font-size: .9rem; }
-.large .on { --r: clamp(14px, 2.6vmin, 22px); --strip: clamp(110px, 21vh, 190px); --w: min(100vw - 17rem, (100vh - var(--strip)) * 16 / 9); }
-.large .on .land { height: calc(100vh - var(--w) * 9 / 16 - .8rem); }
-.large .screen { width: var(--w); height: calc(var(--w) * 9 / 16); }
-.large .side { left: var(--w); right: 0; top: 0; height: calc(var(--w) * 9 / 16); padding: 1.6rem 1.5rem; gap: 1rem; }
-.large .side .now-name { font-size: 2.1rem; }
-.large .side .what { margin-top: .5rem; font-size: 1.1rem; }
-.large .side .note:not(:empty) { margin-top: .8rem; font-size: 1.05rem; font-weight: 700; }
-.large .credit, .large .care { display: block; }
-.large .open { display: none; }
-@media (max-aspect-ratio: 1/1) {
-  .large .on { --w: 100vw; --strip: calc(100vh - 100vw * 9 / 16 - 13rem); }
-  .large .on .land { height: min(34rem, 100vh - 100vw * 9 / 16 - 13rem); }
-  .large .screen { top: 0; }
-  .large .side { left: 0; top: calc(100vw * 9 / 16); height: auto; }
-}
-@media (max-width: 599px) and (max-aspect-ratio: 1/1) {
-  /* too narrow for hills side by side: they lie on their side */
-  .large .film-page:not(.on) .stops time { display: none; }
-  .large body { overflow: auto; }
-  .large .on { display: flex; flex-direction: column; min-height: 100%; }
-  .large .on .screen { position: sticky; z-index: 2; flex: none; }
-  .large .on .land { position: static; order: 1; height: auto; max-height: none; }
-  .large .on .land svg, .large .on .land > .sun { display: none; }
-  .large .on .stops { position: static; flex-direction: column; gap: 3px; }
-  .large .on .stops li { flex: none; height: 56px; position: relative; }
-  .large .on .stops button { width: var(--hill); flex-direction: row; align-items: center; justify-content: space-between; padding: 0 1.1rem 0 1rem; background: var(--land); opacity: 1; font-size: 1.06rem; }
-  .large .on .stops .now::after { content: ""; position: absolute; left: calc(var(--hill) + 10px); top: 14px; width: 28px; height: 28px; border-radius: 50%; background: var(--sun); }
-  .large .side { position: static; order: 2; height: auto; padding: 1.2rem 1rem; gap: .6rem; }
-  .large .side .now-name, .large .side .what { display: none; }
-}
-@media (max-height: 499px) { .large .on .stops time { display: none; } .large .side { padding: 1rem; gap: .5rem; } .large .side .now-name { font-size: 1.5rem; } .large .side .what { font-size: .95rem; } .large .on { --strip: 116px; } .large .on .land { height: 100px; } .large .on .stops button { padding-bottom: .3rem; } }
-
 /* one minute */
 .minute-page { --r: 1.15rem; cursor: pointer; }
 .minute-page .land { height: 46%; pointer-events: none; }
 .minute-page .words { position: absolute; left: 1.4rem; right: 1.4rem; top: 1rem; }
-.minute-page .ask p { margin-top: .45rem; max-width: 25rem; font-size: 1.02rem; }
+.minute-page .ask p { margin-top: .45rem; max-width: 13.6rem; font-size: .98rem; line-height: 1.22; }
 .minute-page .words h1 { font-size: 2.1rem; }
-.minute-page .word { font-size: 4rem; margin-top: .6rem; }
+.minute-page .word { font-size: 3rem; margin-top: .3rem; white-space: nowrap; }
 .minute-page .go { position: absolute; left: 1.4rem; bottom: .55rem; background: var(--sun); color: #1B1F24; z-index: 2; }
 .minute-page.playing .go { background: none; color: #F6F1E7; opacity: .8; }
 .minute-page .go:focus-visible { outline-color: #F6F1E7; }
@@ -112,6 +39,23 @@ button, .go { font: inherit; color: inherit; background: none; border: 0; paddin
 .phone .minute-page .ask p { display: none; }
 .phone .minute-page .word { font-size: 2.2rem; margin-top: .3rem; }
 .phone .minute-page { --r: .7rem; }
+
+.figure { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.figure.swap { transform: scaleX(-1); transform-origin: 75% 50%; }
+.figure path { stroke-linejoin: round; stroke-linecap: round; }
+.figure .skin { fill: #C68A63; }
+.figure .hair { fill: #4A2C20; }
+.figure .leg { fill: var(--legs, var(--sun)); }
+.figure .top { fill: #FBF6EC; }
+.figure .trunk { stroke: #FBF6EC; stroke-width: 34; }
+.figure .spine { fill: none; stroke: #FBF6EC; stroke-width: 66; }
+.figure .mat { stroke: var(--sky); stroke-width: 14; opacity: .8; }
+.night .figure .mat { stroke: #4C6288; }
+
+/* a phone held upright, in a tab of its own: the figure comes to the middle */
+@media (max-aspect-ratio: 1/1) {
+  .figure { inset: auto auto 4.6rem -92%; width: 190%; height: auto; aspect-ratio: 16 / 9; }
+}
 
 /* the opening */
 .start-page { --r: 1.35rem; }
@@ -137,13 +81,6 @@ button, .go { font: inherit; color: inherit; background: none; border: 0; paddin
 .phone .start-page .says h1 { font-size: 1.7rem; }
 .phone .start-page .sub { display: none; }
 .phone .start-page .go { right: .6rem; top: .7rem; padding: 0 .8rem; }
-.phone .cover { left: .6rem; top: .4rem; right: .6rem; }
-.phone .cover .row { position: absolute; right: 0; top: 0; margin: 0; }
-.phone .cover h1 { font-size: 2.1rem; }
-.phone .film-page .land { height: 34%; }
-.phone .film-page .stops, .phone .cover span, .phone .open em, .phone .play { display: none; }
-.phone .cover .open { background: var(--land); color: #F6F1E7; padding: 0 1rem; }
-.phone.night .cover .open { background: var(--sun); color: var(--land); }
 .phone .minute-page .words { left: .6rem; top: .5rem; right: .4rem; }
 .phone .minute-page .land { height: 50%; }
 .phone .minute-page .go { left: .6rem; bottom: .05rem; padding: 0 1rem; }

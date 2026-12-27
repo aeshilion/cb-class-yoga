@@ -1,35 +1,24 @@
 [
   {
     "kind": "Final",
-    "questionText": "You fall out of a balance. What does the teacher say?",
+    "questionText": "What is a good thing to stand next to?",
     "options": [
-      "Start the film again",
-      "Laugh it off",
-      "Hold your breath and freeze"
+      "A glass table",
+      "A wall or a chair",
+      "A cactus"
     ],
     "correctIndex": 1,
-    "explanation": "Laugh it off and step back in."
+    "explanation": "Something you can hold on to."
   },
   {
     "kind": "Final",
-    "questionText": "Your wrists want a break. When may you take one?",
+    "questionText": "The sun climbs again. Which foot is it now?",
     "options": [
-      "Whenever you need one",
-      "Only after the last plank",
-      "Next Tuesday"
-    ],
-    "correctIndex": 0,
-    "explanation": "The teacher says it early on: take a wrist break whenever you need one."
-  },
-  {
-    "kind": "Final",
-    "questionText": "The class starts in \"child's pose\". What does it look like?",
-    "options": [
-      "Standing on one leg",
-      "Running in circles",
-      "Resting on your knees"
+      "The same one, forever",
+      "Both at once",
+      "The other one"
     ],
     "correctIndex": 2,
-    "explanation": "You rest on your knees, arms stretched forward. The wobbling comes later."
+    "explanation": "The feet take turns."
   }
 ]

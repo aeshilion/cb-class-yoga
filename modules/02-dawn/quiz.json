@@ -1,35 +1,24 @@
 [
   {
     "kind": "Final",
-    "questionText": "The film compares \"downward dog\" to a capital letter. Which one?",
+    "questionText": "When do your arms float up?",
     "options": [
-      "O",
-      "A",
-      "S"
-    ],
-    "correctIndex": 1,
-    "explanation": "Hands and feet on the floor, hips on top: a capital A."
-  },
-  {
-    "kind": "Final",
-    "questionText": "You fold forward and your fingers don't reach the floor. Now what?",
-    "options": [
-      "Let them hover. Soft knees are fine.",
-      "Count to ten and jump",
-      "Buy longer arms"
+      "When the sun climbs",
+      "When the phone rings",
+      "When nobody is looking"
     ],
     "correctIndex": 0,
-    "explanation": "The teacher says so: knees may stay soft, fingers may hover."
+    "explanation": "Up with the sun, and down with it again."
   },
   {
     "kind": "Final",
-    "questionText": "The last pose is called \"shavasana\". What do you do?",
+    "questionText": "You don't like sitting on the floor. What now?",
     "options": [
-      "Stand on one leg",
-      "Touch your toes, finally",
-      "Lie on your back, palms up"
+      "Skip yoga",
+      "Sit on a chair",
+      "Sit on the cat"
     ],
-    "correctIndex": 2,
-    "explanation": "You lie there. That is the whole pose."
+    "correctIndex": 1,
+    "explanation": "A chair is fine too. The cat has other plans."
   }
 ]

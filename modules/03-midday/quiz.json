@@ -1,21 +1,10 @@
 [
   {
     "kind": "Final",
-    "questionText": "You have no yoga block. What does the teacher say works too?",
-    "options": [
-      "A book",
-      "A cushion fight",
-      "A sleeping cat"
-    ],
-    "correctIndex": 0,
-    "explanation": "Blocks or books. Finally a use for the thick ones."
-  },
-  {
-    "kind": "Final",
-    "questionText": "What do you sit on in \"chair pose\"?",
+    "questionText": "What do you sit on when the sun sinks?",
     "options": [
       "The edge of the sofa",
-      "A yoga block",
+      "A colleague",
       "Nothing. You just bend your knees as if you did."
     ],
     "correctIndex": 2,
@@ -23,13 +12,13 @@
   },
   {
     "kind": "Final",
-    "questionText": "What is a \"happy baby\"?",
+    "questionText": "How far down do you go?",
     "options": [
-      "Someone who slept through the class",
-      "You, on your back, holding your knees or feet",
-      "The film after this one"
+      "A small bend is enough",
+      "Until you hear a crack",
+      "All the way to the floor"
     ],
-    "correctIndex": 1,
-    "explanation": "You lie on your back and hold your knees or feet. Babies do it all day."
+    "correctIndex": 0,
+    "explanation": "A small bend is enough."
   }
 ]

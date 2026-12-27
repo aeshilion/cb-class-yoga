@@ -1,0 +1,84 @@
+[
+ {
+  "folder": "02-dawn",
+  "slot": "Dawn",
+  "name": "Begin",
+  "line": "You don't need to know a single pose.",
+  "colors": {
+   "sky": "#F4C9A8",
+   "land": "#2F4A4A",
+   "sun": "#E8552D",
+   "ink": "#1B1F24"
+  },
+  "up": "Arms up",
+  "down": "And down",
+  "text": "Sit down. Arms float up as the sun climbs and sink with it. That's it. You just did yoga.",
+  "how": "You sit with crossed legs. A chair is fine too. Breathe in while your arms float up at the sides, breathe out while they sink."
+ },
+ {
+  "folder": "03-midday",
+  "slot": "Midday",
+  "name": "Unstick",
+  "line": "For hips that have been sitting.",
+  "colors": {
+   "sky": "#BFDDE6",
+   "land": "#2E5A4E",
+   "sun": "#F2B91D",
+   "ink": "#1B1F24"
+  },
+  "up": "Reach up",
+  "down": "Sit back",
+  "text": "Stand up. Reach for the sun as it climbs. As it sinks, sit back on a chair that is not there.",
+  "how": "Your feet stay where they are. Breathe in and reach up, breathe out and bend your knees. A small bend is enough."
+ },
+ {
+  "folder": "04-afternoon",
+  "slot": "Afternoon",
+  "name": "Steady",
+  "line": "The hard one. Wobbling is allowed.",
+  "colors": {
+   "sky": "#EAD9A6",
+   "land": "#4A5233",
+   "sun": "#D98A1F",
+   "ink": "#1B1F24"
+  },
+  "up": "One foot",
+  "down": "Both feet",
+  "text": "Lean onto one foot as the sun climbs, come back as it sinks. Next time the other foot.",
+  "how": "The other foot leaves the floor and both arms go out to the sides. Stand next to a wall or a chair, so you can hold on."
+ },
+ {
+  "folder": "05-evening",
+  "slot": "Evening",
+  "name": "Slow down",
+  "line": "Slower, not nothing.",
+  "colors": {
+   "sky": "#D9765A",
+   "land": "#2B2F3A",
+   "sun": "#F6E3C5",
+   "ink": "#1B1F24",
+   "legs": "#E9A23B"
+  },
+  "up": "Sink",
+  "down": "Get round",
+  "text": "On hands and knees. Let your back sink, then make it round like a cat.",
+  "how": "Breathe in and look up a little while your back sinks. Breathe out the long way and push your back up. Hands and knees stay where they are."
+ },
+ {
+  "folder": "06-night",
+  "slot": "Night",
+  "name": "Let go",
+  "line": "For the last minute of the day.",
+  "colors": {
+   "sky": "#16233A",
+   "land": "#0C1422",
+   "sun": "#EDE6D6",
+   "ink": "#F6F1E7",
+   "legs": "#8FA6D8"
+  },
+  "up": "Breathe in",
+  "down": "Knees closer",
+  "text": "Lie on your back, on your bed if you like. Breathe out and let your knees come closer.",
+  "how": "Breathe in, and your feet go back to the floor. Breathe out, and your hands bring your knees closer. When the minute is over, stay a little longer."
+ }
+]

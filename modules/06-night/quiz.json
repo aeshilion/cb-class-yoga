@@ -1,35 +1,24 @@
 [
   {
     "kind": "Final",
-    "questionText": "What should you have ready for this film?",
+    "questionText": "When do your knees come closer?",
     "options": [
-      "Running shoes",
-      "A few cushions or pillows",
-      "A whistle"
-    ],
-    "correctIndex": 1,
-    "explanation": "A few cushions or thick pillows. One from the couch works."
-  },
-  {
-    "kind": "Final",
-    "questionText": "Where do your legs go first?",
-    "options": [
-      "Up the wall",
-      "Around the block",
-      "Behind your ears"
-    ],
-    "correctIndex": 0,
-    "explanation": "You lie down and rest your legs up the wall. No wall? Stack pillows."
-  },
-  {
-    "kind": "Final",
-    "questionText": "What should your phone do meanwhile?",
-    "options": [
-      "Read you the news",
-      "Count your steps",
-      "Nothing. Off or in flight mode."
+      "When you count sheep",
+      "When the alarm rings",
+      "When you breathe out"
     ],
     "correctIndex": 2,
-    "explanation": "Unless it is the one playing the film, of course."
+    "explanation": "Out, and closer. In, and the feet go back."
+  },
+  {
+    "kind": "Final",
+    "questionText": "The minute is over. What now?",
+    "options": [
+      "Jump up",
+      "Stay a little longer",
+      "Check your mail"
+    ],
+    "correctIndex": 1,
+    "explanation": "Nobody is waiting. Stay a little longer."
   }
 ]

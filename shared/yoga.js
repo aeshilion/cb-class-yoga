@@ -98,12 +98,12 @@ function figure(slot) {
 
 // ---------- one minute: six hills, four seconds up, six seconds down ----------
 function minute() {
-  const data = JSON.parse($('#move').textContent), LOW = 0.52, HIGH = 0.92, UP = 0.4;
+  const data = JSON.parse($('#move').textContent), LOW = 0.52, HIGH = 0.92, UP = 0.4, EDGE = 0.08; // a flat edge, so the whole sun is in the picture
   const wave = (x) => {
     const p = (x * 6) % 1, t = p < UP ? p / UP : 1 - (p - UP) / (1 - UP);
     return mix(LOW, HIGH, x >= 1 ? 0 : (1 - Math.cos(t * Math.PI)) / 2);
   };
-  const points = Array.from({ length: 361 }, (_, i) => `${(i / 360 * 1000).toFixed(1)} ${(100 - wave(i / 360) * 100).toFixed(2)}`);
+  const points = Array.from({ length: 361 }, (_, i) => `${(i / 360 * 1000).toFixed(1)} ${(100 - wave(Math.min(Math.max((i / 360 - EDGE) / (1 - 2 * EDGE), 0), 1)) * 100).toFixed(2)}`);
   $('.land path').setAttribute('d', `M0 100L${points.join('L')}L1000 100Z`);
   const button = $('.go'), pose = figure(data.slot), ask = $('.ask'), word = $('.word');
   let began = 0, raf = 0, said = '';
@@ -114,20 +114,19 @@ function minute() {
     began = 0;
     $('main').classList.remove('playing');
     ask.hidden = !!done;
-    word.hidden = !done;
-    if (done) say('That counts.');
+    word.hidden = true;
     button.textContent = done ? 'Again' : 'Start';
-    if (!done) { placeSun(0.05, wave(0.05)); pose(calm ? 1 : 0, 0); }
+    if (!done) { placeSun(EDGE, wave(0)); pose(calm ? 1 : 0, 0); }
   }
   function tick(t) {
     if (!began) return;
     const x = (t - began) / 60000;
     if (x >= 1) return stop(true);
-    // With reduced motion the sun moves once per breath, the words carry the rhythm.
-    const shown = calm ? (Math.floor(x * 6) + UP) / 6 : x;
-    placeSun(Math.min(Math.max(shown, 0.05), 0.95), wave(shown));
-    pose((wave(shown) - LOW) / (HIGH - LOW), Math.floor(shown * 6));
-    say((x * 6) % 1 < UP ? data.minute.up : data.minute.down);
+    // With reduced motion there are two pictures per breath, one for each word.
+    const breath = Math.floor(x * 6), inhale = (x * 6) % 1 < UP, shown = calm ? (breath + (inhale ? UP : 1)) / 6 : x;
+    placeSun(mix(EDGE, 1 - EDGE, shown), wave(shown));
+    pose((wave(shown) - LOW) / (HIGH - LOW), breath);
+    say(inhale ? data.minute.up : data.minute.down);
     raf = requestAnimationFrame(tick);
   }
   $('main').addEventListener('click', () => {
